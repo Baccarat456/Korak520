@@ -1,0 +1,18 @@
+{
+  "name": "github-star-history-scraper",
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Scraper to collect GitHub star history (stargazers and starred_at) using API or HTML fallback.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "apify": "^3.4.2",
+    "crawlee": "^3.13.8"
+  },
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "author": "It's not you it's me",
+  "license": "ISC"
+}

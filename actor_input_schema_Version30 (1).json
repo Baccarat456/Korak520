@@ -1,0 +1,47 @@
+{
+  "title": "Input schema of the GitHub Star-History Scraper",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "repos": {
+      "title": "Repositories",
+      "type": "array",
+      "description": "List of repositories to scrape in owner/repo format (e.g. \"vercel/next.js\").",
+      "editor": "requestListSources",
+      "prefill": [
+        {
+          "repo": "vercel/next.js"
+        }
+      ]
+    },
+    "useGitHubApi": {
+      "title": "Use GitHub API",
+      "type": "boolean",
+      "description": "If true, use the GitHub REST API (recommended). Requires a Personal Access Token to increase rate limits.",
+      "default": true
+    },
+    "githubToken": {
+      "title": "GitHub Token (optional)",
+      "type": "string",
+      "description": "Personal Access Token for GitHub API (recommended). Leave empty to use anonymous API or scraping fallback."
+    },
+    "perRepoMaxStars": {
+      "title": "Max stargazer events per repo",
+      "type": "integer",
+      "description": "Maximum number of stargazer events to fetch per repo (set large for full history).",
+      "default": 1000
+    },
+    "maxRequestsPerCrawl": {
+      "title": "Max Requests per Crawl",
+      "type": "integer",
+      "description": "Maximum number of HTTP requests the crawler will perform in total.",
+      "default": 1000
+    },
+    "rateLimitMillis": {
+      "title": "Milliseconds between API requests",
+      "type": "integer",
+      "description": "Delay between consecutive API calls to avoid hitting rate limits (recommended when unauthenticated).",
+      "default": 300
+    }
+  }
+}

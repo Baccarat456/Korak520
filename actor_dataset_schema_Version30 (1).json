@@ -1,0 +1,22 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": ["repo", "repo_url", "repo_stars", "event_count", "latest_star_at"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "repo": { "label": "Repository", "format": "text" },
+          "repo_url": { "label": "Repo URL", "format": "link" },
+          "repo_stars": { "label": "Current stars", "format": "text" },
+          "event_count": { "label": "Star events collected", "format": "text" },
+          "latest_star_at": { "label": "Latest star", "format": "text" }
+        }
+      }
+    }
+  }
+}
